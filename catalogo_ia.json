@@ -1,0 +1,484 @@
+{
+ "version": "2026-12-20",
+ "herramientas": [
+  {
+   "id": "web-claude",
+   "nombre": "Claude",
+   "url": "https://claude.ai",
+   "categoria": "LLM y chat",
+   "descripcion": "Asistente de IA de Anthropic",
+   "gratis": true,
+   "alias": [
+    "claude"
+   ]
+  },
+  {
+   "id": "web-chatgpt",
+   "nombre": "ChatGPT",
+   "url": "https://chatgpt.com",
+   "categoria": "LLM y chat",
+   "descripcion": "Asistente de IA de OpenAI",
+   "gratis": true,
+   "alias": [
+    "chatgpt"
+   ]
+  },
+  {
+   "id": "web-gemini",
+   "nombre": "Gemini",
+   "url": "https://gemini.google.com",
+   "categoria": "LLM y chat",
+   "descripcion": "Asistente de IA de Google",
+   "gratis": true,
+   "alias": [
+    "gemini"
+   ]
+  },
+  {
+   "id": "web-deepseek",
+   "nombre": "DeepSeek",
+   "url": "https://chat.deepseek.com",
+   "categoria": "LLM y chat",
+   "descripcion": "Asistente de IA, fuerte en razonamiento",
+   "gratis": true,
+   "alias": [
+    "deepseek"
+   ]
+  },
+  {
+   "id": "web-copilot",
+   "nombre": "Copilot",
+   "url": "https://copilot.microsoft.com",
+   "categoria": "LLM y chat",
+   "descripcion": "Asistente de IA de Microsoft",
+   "gratis": true,
+   "alias": [
+    "copilot",
+    "microsoft copilot"
+   ]
+  },
+  {
+   "id": "web-lechat",
+   "nombre": "Le Chat",
+   "url": "https://chat.mistral.ai",
+   "categoria": "LLM y chat",
+   "descripcion": "Asistente de IA europeo (Mistral)",
+   "gratis": true,
+   "alias": [
+    "le chat",
+    "mistral"
+   ]
+  },
+  {
+   "id": "web-perplexity",
+   "nombre": "Perplexity",
+   "url": "https://www.perplexity.ai",
+   "categoria": "LLM y chat",
+   "descripcion": "Buscador con IA que cita sus fuentes",
+   "gratis": true,
+   "alias": [
+    "perplexity"
+   ]
+  },
+  {
+   "id": "web-elevenlabs",
+   "nombre": "ElevenLabs",
+   "url": "https://elevenlabs.io",
+   "categoria": "Audio y voz",
+   "descripcion": "Voces y locuciones con IA",
+   "gratis": true,
+   "alias": [
+    "elevenlabs"
+   ]
+  },
+  {
+   "id": "web-suno",
+   "nombre": "Suno",
+   "url": "https://suno.com",
+   "categoria": "Audio y voz",
+   "descripcion": "Canciones y música con IA",
+   "gratis": true,
+   "alias": [
+    "suno"
+   ]
+  },
+  {
+   "id": "web-notebooklm",
+   "nombre": "NotebookLM",
+   "url": "https://notebooklm.google.com",
+   "categoria": "Audio y voz",
+   "descripcion": "Resume tus documentos y crea pódcast",
+   "gratis": true,
+   "alias": [
+    "notebooklm"
+   ]
+  },
+  {
+   "id": "web-adobepodcast",
+   "nombre": "Adobe Podcast",
+   "url": "https://podcast.adobe.com",
+   "categoria": "Audio y voz",
+   "descripcion": "Limpia y mejora grabaciones de voz",
+   "gratis": true,
+   "alias": [
+    "adobe podcast"
+   ]
+  },
+  {
+   "id": "web-turboscribe",
+   "nombre": "TurboScribe",
+   "url": "https://turboscribe.ai",
+   "categoria": "Audio y voz",
+   "descripcion": "Transcribe audio y vídeo a texto",
+   "gratis": true,
+   "alias": [
+    "turboscribe"
+   ]
+  },
+  {
+   "id": "web-moises",
+   "nombre": "Moises",
+   "url": "https://moises.ai",
+   "categoria": "Audio y voz",
+   "descripcion": "Separa voz e instrumentos de una canción",
+   "gratis": true,
+   "alias": [
+    "moises"
+   ]
+  },
+  {
+   "id": "web-capcut",
+   "nombre": "CapCut",
+   "url": "https://www.capcut.com",
+   "categoria": "Vídeo",
+   "descripcion": "Editor de vídeo con efectos de IA",
+   "gratis": true,
+   "alias": [
+    "capcut"
+   ]
+  },
+  {
+   "id": "web-clipchamp",
+   "nombre": "Clipchamp",
+   "url": "https://clipchamp.com",
+   "categoria": "Vídeo",
+   "descripcion": "Editor de vídeo de Microsoft",
+   "gratis": true,
+   "alias": [
+    "clipchamp",
+    "microsoft clipchamp"
+   ]
+  },
+  {
+   "id": "web-runway",
+   "nombre": "Runway",
+   "url": "https://runwayml.com",
+   "categoria": "Vídeo",
+   "descripcion": "Vídeo con IA (créditos al empezar)",
+   "gratis": true,
+   "alias": [
+    "runway"
+   ]
+  },
+  {
+   "id": "web-kling",
+   "nombre": "Kling",
+   "url": "https://klingai.com",
+   "categoria": "Vídeo",
+   "descripcion": "Vídeos con IA a partir de texto o imagen",
+   "gratis": true,
+   "alias": [
+    "kling"
+   ]
+  },
+  {
+   "id": "web-hailuo",
+   "nombre": "Hailuo",
+   "url": "https://hailuoai.video",
+   "categoria": "Vídeo",
+   "descripcion": "Vídeos cortos con IA",
+   "gratis": true,
+   "alias": [
+    "hailuo"
+   ]
+  },
+  {
+   "id": "web-veed",
+   "nombre": "VEED",
+   "url": "https://www.veed.io",
+   "categoria": "Vídeo",
+   "descripcion": "Editor de vídeo con subtítulos automáticos",
+   "gratis": true,
+   "alias": [
+    "veed"
+   ]
+  },
+  {
+   "id": "web-canva",
+   "nombre": "Canva",
+   "url": "https://www.canva.com",
+   "categoria": "Imagen",
+   "descripcion": "Diseños, carteles y presentaciones",
+   "gratis": true,
+   "alias": [
+    "canva"
+   ]
+  },
+  {
+   "id": "web-designer",
+   "nombre": "Microsoft Designer",
+   "url": "https://designer.microsoft.com",
+   "categoria": "Imagen",
+   "descripcion": "Imágenes y diseños con IA",
+   "gratis": true,
+   "alias": [
+    "designer",
+    "microsoft designer"
+   ]
+  },
+  {
+   "id": "web-firefly",
+   "nombre": "Adobe Firefly",
+   "url": "https://firefly.adobe.com",
+   "categoria": "Imagen",
+   "descripcion": "Imágenes con IA de Adobe",
+   "gratis": true,
+   "alias": [
+    "firefly",
+    "adobe firefly"
+   ]
+  },
+  {
+   "id": "web-leonardo",
+   "nombre": "Leonardo",
+   "url": "https://leonardo.ai",
+   "categoria": "Imagen",
+   "descripcion": "Imágenes con IA (fichas diarias gratis)",
+   "gratis": true,
+   "alias": [
+    "leonardo"
+   ]
+  },
+  {
+   "id": "web-ideogram",
+   "nombre": "Ideogram",
+   "url": "https://ideogram.ai",
+   "categoria": "Imagen",
+   "descripcion": "Imágenes con IA, buena con textos",
+   "gratis": true,
+   "alias": [
+    "ideogram"
+   ]
+  },
+  {
+   "id": "web-krea",
+   "nombre": "Krea",
+   "url": "https://www.krea.ai",
+   "categoria": "Imagen",
+   "descripcion": "Imágenes y mejora de calidad con IA",
+   "gratis": true,
+   "alias": [
+    "krea"
+   ]
+  },
+  {
+   "id": "web-make",
+   "nombre": "Make",
+   "url": "https://www.make.com",
+   "categoria": "Agentes y automatización",
+   "descripcion": "Automatizaciones visuales entre apps",
+   "gratis": true,
+   "alias": [
+    "make"
+   ]
+  },
+  {
+   "id": "web-zapier",
+   "nombre": "Zapier",
+   "url": "https://zapier.com",
+   "categoria": "Agentes y automatización",
+   "descripcion": "Conecta apps y automatiza tareas",
+   "gratis": true,
+   "alias": [
+    "zapier"
+   ]
+  },
+  {
+   "id": "web-n8n",
+   "nombre": "n8n",
+   "url": "https://n8n.io",
+   "categoria": "Agentes y automatización",
+   "descripcion": "Automatizaciones y agentes (gratis en tu PC)",
+   "gratis": true,
+   "alias": [
+    "n8n"
+   ]
+  },
+  {
+   "id": "web-gumloop",
+   "nombre": "Gumloop",
+   "url": "https://www.gumloop.com",
+   "categoria": "Agentes y automatización",
+   "descripcion": "Flujos de trabajo con IA sin programar",
+   "gratis": true,
+   "alias": [
+    "gumloop"
+   ]
+  },
+  {
+   "id": "web-pipedream",
+   "nombre": "Pipedream",
+   "url": "https://pipedream.com",
+   "categoria": "Agentes y automatización",
+   "descripcion": "Automatizaciones con código o sin él",
+   "gratis": true,
+   "alias": [
+    "pipedream"
+   ]
+  },
+  {
+   "id": "web-ifttt",
+   "nombre": "IFTTT",
+   "url": "https://ifttt.com",
+   "categoria": "Agentes y automatización",
+   "descripcion": "Reglas sencillas «si pasa esto, haz aquello»",
+   "gratis": true,
+   "alias": [
+    "ifttt"
+   ]
+  },
+  {
+   "id": "web-lovable",
+   "nombre": "Lovable",
+   "url": "https://lovable.dev",
+   "categoria": "Creación web",
+   "descripcion": "Webs y apps describiéndolas con texto",
+   "gratis": true,
+   "alias": [
+    "lovable"
+   ]
+  },
+  {
+   "id": "web-bolt",
+   "nombre": "Bolt",
+   "url": "https://bolt.new",
+   "categoria": "Creación web",
+   "descripcion": "Webs y apps con IA en el navegador",
+   "gratis": true,
+   "alias": [
+    "bolt"
+   ]
+  },
+  {
+   "id": "web-v0",
+   "nombre": "v0",
+   "url": "https://v0.app",
+   "categoria": "Creación web",
+   "descripcion": "Pantallas y webs con IA (Vercel)",
+   "gratis": true,
+   "alias": [
+    "v0"
+   ]
+  },
+  {
+   "id": "web-replit",
+   "nombre": "Replit",
+   "url": "https://replit.com",
+   "categoria": "Creación web",
+   "descripcion": "Crea y publica apps con IA",
+   "gratis": true,
+   "alias": [
+    "replit"
+   ]
+  },
+  {
+   "id": "web-framer",
+   "nombre": "Framer",
+   "url": "https://www.framer.com",
+   "categoria": "Creación web",
+   "descripcion": "Webs de diseño cuidado, sin programar",
+   "gratis": true,
+   "alias": [
+    "framer"
+   ]
+  },
+  {
+   "id": "web-base44",
+   "nombre": "Base44",
+   "url": "https://base44.com",
+   "categoria": "Creación web",
+   "descripcion": "Apps completas a partir de una descripción",
+   "gratis": true,
+   "alias": [
+    "base44"
+   ]
+  },
+  {
+   "id": "web-github",
+   "nombre": "GitHub",
+   "url": "https://github.com",
+   "categoria": "Desarrollo",
+   "descripcion": "Repositorios de código",
+   "gratis": true,
+   "alias": [
+    "github",
+    "github desktop"
+   ]
+  },
+  {
+   "id": "web-aistudio",
+   "nombre": "Google AI Studio",
+   "url": "https://aistudio.google.com",
+   "categoria": "Desarrollo",
+   "descripcion": "Prueba los modelos de Google y crea apps",
+   "gratis": true,
+   "alias": [
+    "ai studio"
+   ]
+  },
+  {
+   "id": "web-huggingface",
+   "nombre": "Hugging Face",
+   "url": "https://huggingface.co",
+   "categoria": "Desarrollo",
+   "descripcion": "Modelos y demos de IA abiertos",
+   "gratis": true,
+   "alias": [
+    "hugging face"
+   ]
+  },
+  {
+   "id": "web-colab",
+   "nombre": "Google Colab",
+   "url": "https://colab.research.google.com",
+   "categoria": "Desarrollo",
+   "descripcion": "Cuadernos de Python en la nube",
+   "gratis": true,
+   "alias": [
+    "colab"
+   ]
+  },
+  {
+   "id": "web-openrouter",
+   "nombre": "OpenRouter",
+   "url": "https://openrouter.ai",
+   "categoria": "Desarrollo",
+   "descripcion": "Muchos modelos de IA con una sola clave",
+   "gratis": true,
+   "alias": [
+    "openrouter"
+   ]
+  },
+  {
+   "id": "web-kaggle",
+   "nombre": "Kaggle",
+   "url": "https://www.kaggle.com",
+   "categoria": "Desarrollo",
+   "descripcion": "Datos, cuadernos y cursos de IA",
+   "gratis": true,
+   "alias": [
+    "kaggle"
+   ]
+  }
+ ]
+}
