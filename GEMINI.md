@@ -2,6 +2,17 @@
 
 Este repositorio es público. Lee antes el archivo `CLAUDE.md` de esta misma carpeta, si existe: tiene el estado del proyecto y sus reglas propias, y aplícalas también tú.
 
+## Antes de terminar (obligatorio, para cualquier IA)
+
+No des la tarea por acabada ni te despidas hasta haber hecho esto, aunque la herramienta que uses no guarde nada sola:
+
+1. **Actualiza `docs/CONTINUAR.md`**: qué se ha hecho, cómo queda, siguiente paso y preguntas abiertas (sustituye el contenido, no lo alargues) y pon la fecha de hoy en «Última actualización».
+2. **Guarda todo en el repositorio**: `git add -A`, `git commit` con un mensaje claro en español y `git push` a la rama `main`. Lo que solo está en tu conversación o en tu carpeta se pierde.
+3. **Comprueba que ha subido**: `git status` debe decir que no queda nada pendiente y que está al día con `origin/main`. Si el `push` falla, no lo ignores: díselo a la persona responsable con palabras sencillas.
+4. **Díselo a la persona responsable** en una o dos frases: qué has guardado y dónde.
+
+Si no puedes ejecutar comandos (por ejemplo, en un chat sin acceso al repositorio), escribe al final el texto completo y actualizado de `docs/CONTINUAR.md` y pide que lo guarde en el repositorio y lo suba a GitHub.
+
 ## Reglas comunes a todos los repositorios
 
 - **Responde y escribe los mensajes de commit en español**, sin mezclar inglés.
