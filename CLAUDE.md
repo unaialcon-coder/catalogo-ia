@@ -27,7 +27,7 @@ En Claude Code esto ya lo hacen los hooks de `.claude/settings.json`, que se eje
 El estado del proyecto y lo que falta por hacer están en **`docs/CONTINUAR.md`**. Sirve para que cualquier persona o IA (Claude, Gemini, ChatGPT u otra) pueda seguir sin preguntar nada.
 
 - **Al empezar**, léelo y mira con `git log` si ha cambiado algo desde su fecha de «Última actualización».
-- **Al terminar la sesión**, actualízalo: sustitúyelo por el estado real (qué se hizo, cómo queda, siguiente paso y preguntas abiertas) en vez de añadir debajo. En Claude Code, la skill `traspaso` lo hace.
+- **Al terminar la sesión**, actualízalo: sustitúyelo por el estado real (qué se hizo, cómo queda, siguiente paso y preguntas abiertas) en vez de añadir debajo.
 - Los hooks de `.claude/settings.json` solo guardan y suben los cambios a GitHub; **no escriben este documento**. Actualizarlo forma parte de terminar la tarea.
 - No escribas en él claves, contraseñas ni datos personales.
 
